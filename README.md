@@ -20,8 +20,8 @@ Below are the open-source frameworks and tools I work with:
 <a href="https://github.com/ShinChven/m3-expressive">
   <img width="48%" src="https://opengraph.githubassets.com/1/ShinChven/m3-expressive" alt="m3-expressive" />
 </a>
-<a href="https://github.com/ShinChven/nano-banana-skills">
-  <img width="48%" src="https://opengraph.githubassets.com/1/ShinChven/nano-banana-skills" alt="nano-banana-skills" />
+<a href="https://github.com/ShinChven/web2pdf">
+  <img width="48%" src="https://opengraph.githubassets.com/1/ShinChven/web2pdf" alt="web2pdf" />
 </a>
 <a href="https://github.com/ShinChven/comfydl">
   <img width="48%" src="https://opengraph.githubassets.com/1/ShinChven/comfydl" alt="comfydl" />
